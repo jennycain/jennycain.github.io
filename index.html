@@ -374,8 +374,8 @@ details p{font-size:16px;color:#dcd8cf}
       </div>
 
       <h3 class="sub">The made-up berry that erased a real date</h3>
-      <p>During testing, an agent tried a food that doesn’t exist: “tomorrowberry crisps.” The date on the card vanished. The log showed why: the model had read “tomorrow” out of “tomorrowberry.” Now a date word only counts when someone typed it as a whole word, and a failing test came before the fix.</p>
-      <blockquote class="own">Check the evidence before fixing: a plausible cause isn’t the cause.<cite>From my final presentation</cite></blockquote>
+      <p>During testing, an agent tried to preserve a food that doesn’t exist: “tomorrowberry crisps.” The made-on date on the card vanished. The log showed why: the model had pulled “tomorrow” out of “tomorrowberry.” Now a date word only counts when someone typed it as a whole word. A failing test came before the fix.</p>
+      <blockquote class="own">Check the evidence before fixing: a plausible cause isn’t always the cause.<cite>From my final presentation</cite></blockquote>
 
       <figure class="vid" style="max-width:680px"><video class="bw" src="img/pantry.mp4" poster="img/pantry-poster.webp" width="1048" height="1048" style="height:auto" controls playsinline preload="none" aria-label="Three-minute demo of The Preserved Pantry with Jenny’s voiceover"></video><figcaption>The three-minute demo, with my voiceover.</figcaption></figure>
       <details><summary>What the video shows</summary>
@@ -401,7 +401,7 @@ details p{font-size:16px;color:#dcd8cf}
     <p>I learn it by hand first, then I hand over the typing and keep the decisions. These are my own prompts, from the logs I kept (typos fixed).</p>
     <div class="quotes">
       <div><blockquote>“Do not write any code until I approve your summary.”</blockquote><p>The plan comes first. I ask questions and change it before anything gets built.</p></div>
-      <div><blockquote>“Do not ever proceed from one step to the next until you and I have confirmed that that is what I want you to do.”</blockquote><p>One step at a time, with a stop after each.</p></div>
+      <div><blockquote>“Do not proceed from one step to the next until I have confirmed that the previous step works as intended.”</blockquote><p>One step at a time, with a stop after each.</p></div>
       <div><blockquote>“Why did you skip one of the tests?”</blockquote><p>I read the results, not just the summary.</p></div>
       <div><blockquote>“You did not change any code, did you? You just created tests?”</blockquote><p>I check that the work stayed inside what I asked for.</p></div>
     </div>
@@ -445,7 +445,7 @@ details p{font-size:16px;color:#dcd8cf}
   <div class="over band">
     <div class="wrap">
       <a class="sign fs" href="#markers" style="max-width:420px;font-size:17px"><span class="tab">FS 1</span><b>The Pivots</b><span>Why I keep reinventing</span></a>
-      <p style="margin:22px 0 0;font-size:19px;max-width:46ch">Real estate is such a social business, and I’m an introvert. I needed work that would let me spend time inside my own mind.</p>
+      <p style="margin:22px 0 0;font-size:19px;max-width:46ch">Real estate is a social business, and I’m an introvert. I needed to step into a new space and found a home in tech.</p>
     </div>
   </div>
 </section>
@@ -467,8 +467,9 @@ details p{font-size:16px;color:#dcd8cf}
 #markers{position:relative;overflow:hidden}
 #markers>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 50%}
 #markers .over{position:relative;background:linear-gradient(90deg,#000000d9 0,#000000b0 55%,#00000040)}
-.mm{display:grid;gap:14px;margin-top:18px;max-width:640px}
-.mm div{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;align-items:center}
+.mm{display:grid;gap:0;margin-top:18px;max-width:640px}
+.mm div{display:grid;grid-template-columns:64px minmax(0,1fr);gap:18px;align-items:start;padding:18px 0;border-top:1px solid #ffffff38}
+.mm div:first-child{border-top:0;padding-top:4px}
 .mm .post{background:var(--green);color:#fff;border-radius:6px;text-align:center;padding:6px 0;font:800 13px/1.15 Overpass,sans-serif;box-shadow:inset 0 0 0 2px var(--green),inset 0 0 0 4px #fff}
 .mm .post b{display:block;font-size:24px}
 .mm p{margin:0}.mm strong{display:block;font-family:Overpass,sans-serif;font-size:19px}
@@ -501,7 +502,7 @@ footer small{display:block;color:var(--mute);margin-top:22px;font-size:14px}
   <div class="over band">
     <div class="wrap">
       <h2>Destination set. Route: we’ll see.</h2>
-      <p class="lead">If you know where you want to go, it’s OK that your headlights only shine so far. You don’t need to see the entire distance to know where you’re going, or to make progress, as long as the wheels keep turning.</p>
+      <p class="lead">Your headlights only shine so far. Decide where you want to go and trust that the reflectors will guide you.</p>
       <p>Mile 4 is out there. Want to ride along?</p>
       <div class="row">
         <a class="btn g" href="https://www.linkedin.com/in/jenny-cain-212a95a/">LinkedIn</a>
